@@ -83,7 +83,7 @@ jobs:
           REGISTRY: ${{ env.REGISTRY }}
           OWNER: ${{ github.repository_owner }}
           APP_REPO: ${{ github.event.repository.name }}
-          GITOPS_REPO: ${{ secrets.GITOPS_REPO }}   # e.g., "yourname/your-gitops-repo"
+          GITOPS_REPO: ${{ secrets.GITOPS_REPO }}   # e.g.s, "yourname/your-gitops-repo"
           GIT_TOKEN: ${{ secrets.GITOPS_PAT }}      # PAT with repo scope
           TARGET_BRANCH: ${{ env.TARGET_BRANCH }}
         run: |
